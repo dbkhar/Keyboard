@@ -1,0 +1,52 @@
+body {
+    padding: 0px;
+    background-image: linear-gradient(to right,black,red,black);
+    padding: 0px;
+   
+}
+.border {
+    
+    height: 250px;
+    width: 800px;
+    text-align: center;
+    margin-top: 170px;
+    margin-left: 200px;
+    padding: 20px;
+    border-radius: 20px;
+  
+    
+}
+.key {
+    padding: 5px;
+    border: 3px solid black;
+    border-radius: 8px; 
+    cursor: pointer;
+    height: 50px;
+    width: 170px; 
+    font-size: 20px;   
+    
+    
+}
+.key:hover {
+    background-color:black;
+    color: white;
+}
+.row {
+    text-align: center;
+    display: flex;
+    gap: 5px;
+    margin-bottom: 2px;
+}
+.key_space {
+    width: 820px;
+    font-size: 30px;
+    border-radius: 9px;
+    border: 3px solid black;
+}
+.key_space:hover {
+    background-color:black;
+    color: white;
+    cursor: pointer;
+    
+}
+
